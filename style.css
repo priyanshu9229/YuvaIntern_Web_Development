@@ -187,4 +187,92 @@ footer {
     #projects {
         grid-template-columns: 1fr;
     }
+
+    #themeToggle {
+        position: static;
+        margin-top: 15px;
+    }
+}
+
+
+/* Dark Mode Styling */
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode header,
+.dark-mode footer {
+    background-color: #000000;
+}
+
+.dark-mode section {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode #projects article {
+    background-color: #333333;
+    color: white;
+}
+
+.dark-mode #projects article h3 {
+    color: #93c5fd;
+}
+
+.dark-mode #projects article p {
+    color: #ffffff;
+}
+
+#themeToggle {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+}
+
+/* Back to Top Button */
+
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    padding: 12px 18px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#backToTop:hover {
+    background-color: #1e40af;
+}
+
+
+/* Position Theme Button at Top Right */
+
+header {
+    position: relative;
+}
+
+#themeToggle {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+}
+
+#themeToggle:hover {
+    background-color: #0056b3;
 }
