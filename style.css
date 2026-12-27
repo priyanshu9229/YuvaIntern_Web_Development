@@ -167,6 +167,10 @@ footer {
 /* Mobile responsive design */
 @media (max-width: 768px) {
 
+    header {
+        padding: 75px 15px 25px;
+    }
+
     header h1 {
         font-size: 25px;
     }
@@ -189,8 +193,10 @@ footer {
     }
 
     #themeToggle {
-        position: static;
-        margin-top: 15px;
+        top: 12px;
+        right: 12px;
+        padding: 8px 12px;
+        font-size: 12px;
     }
 }
 
@@ -276,3 +282,4 @@ header {
 #themeToggle:hover {
     background-color: #0056b3;
 }
+
